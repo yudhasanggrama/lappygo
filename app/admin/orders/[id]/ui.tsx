@@ -306,7 +306,7 @@ export default function AdminOrderClient({
             onValueChange={(v) => updateStatus(v as NextStatus)}
             disabled={loading}
           >
-            <SelectTrigger className="sm:w-[220px]">
+            <SelectTrigger className="sm:w-55">
               <SelectValue placeholder="Select status" />
             </SelectTrigger>
             <SelectContent>
